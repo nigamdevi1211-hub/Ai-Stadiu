@@ -1,0 +1,8 @@
+{
+  "name": "Remix Viraj Smart App",
+  "description": "An all-in-one educational and entertainment app featuring learning tools, fun games, creative drawing, and smart search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
